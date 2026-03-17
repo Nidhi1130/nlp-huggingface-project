@@ -1,0 +1,11 @@
+input,output,decoding,tokens_out,constraint_passed,notes
+I enjoy reading books in the evening.,I enjoy reading books in the evening.,beam,7,False,too short
+I enjoy reading books in the evening.,I enjoy reading in the evening.,sampling,6,False,too short
+The weather today is very pleasant and sunny.,The weather today is very pleasant and sunny.,beam,8,True,
+The weather today is very pleasant and sunny.,The weather today is very pleasant and sunny.,sampling,8,True,
+Students should complete their assignments on time.,"Output exactly one sentence, 8 to 24 words, and end with a period. Students should complete their assignments on time.",beam,20,False,>1 sentence
+Students should complete their assignments on time.,"Output exactly one sentence, 8 to 24 words, and end with a period. Students should complete their assignments on time.",sampling,20,False,>1 sentence
+Technology makes communication faster and easier.,Technology makes communication faster and easier.,beam,6,False,too short
+Technology makes communication faster and easier.,Technology makes communication faster and easier.,sampling,6,False,too short
+Eating healthy food helps people stay strong and active.,Eating healthy food helps people stay strong and active.,beam,9,True,
+Eating healthy food helps people stay strong and active.,Eating healthy food helps people stay strong and active.,sampling,9,True,
